@@ -1,0 +1,6 @@
+scenario,mean_vans,ev_pct,mean_km_day,mean_cost_day,mean_co2_kg_day,all_sla_pct,pharma_sla_pct,ann_cost_lakh,ann_co2_t
+R0_Manual_Diesel,4.17,0.0,298.8,20895.0,73.21,64.25,43.85,76.27,26.72
+R1_2Opt_Diesel,3.99,0.0,217.76,16109.0,53.35,75.78,64.5,58.8,19.47
+R2_MixedEV_ColdChain,4.84,79.2,240.05,14998.0,23.22,80.72,68.75,54.74,8.47
+R3_Monsoon_StaticDiesel,4.17,0.0,309.09,22210.0,75.73,58.52,39.9,81.07,27.64
+R4_Monsoon_EV_Dynamic,4.84,79.2,235.08,14428.0,22.74,82.95,71.5,52.66,8.3

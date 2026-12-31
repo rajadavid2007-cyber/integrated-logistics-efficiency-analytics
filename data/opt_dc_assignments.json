@@ -1,0 +1,15 @@
+{
+  "s1_open": [
+    "Delhi_NCR_DC",
+    "Chennai_South_DC",
+    "Hyderabad_DC"
+  ],
+  "s2_knee_open": [
+    "Delhi_NCR_DC",
+    "Mumbai_West_DC",
+    "Chennai_South_DC",
+    "Hyderabad_DC"
+  ],
+  "knee_point_idx": 3,
+  "s2_knee_co2_cap": 15.93
+}

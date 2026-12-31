@@ -1,0 +1,4 @@
+comparison,cost_diff_day,wait_diff_min,t_cost,p_cost
+D1_AddBay_4Docks vs D0_Base_3Docks,2793.0,-11.64,8.69,5.05e-17
+D2_Slot_PharmaPri vs D0_Base_3Docks,-1490.0,-12.87,-3.8,1.65e-04
+D4_Diwali40_FlexSlot vs D3_Diwali40_Unprep,-57019.0,-80.82,-19.11,1.61e-61

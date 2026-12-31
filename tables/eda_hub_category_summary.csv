@@ -1,0 +1,17 @@
+hub,category,days,mean_demand,median_demand,std_demand,max_demand,cv_pct,mean_lt_d,p95_lt_d,delay_rate_pct,revenue_cr
+Bengaluru_Central,Apparel_Retail,1096,200.4,178.0,80.57,751,40.2,2.03,2.65,10.58,20.87
+Bengaluru_Central,Electronics,1096,115.36,98.0,60.61,606,52.54,2.03,2.68,10.4,53.1
+Bengaluru_Central,FMCG_Express,1096,327.16,319.0,63.27,611,19.34,2.04,2.67,11.59,6.45
+Bengaluru_Central,Pharma_ColdChain,1096,133.24,132.0,25.92,205,19.46,2.05,2.68,11.5,9.93
+Chennai_South,Apparel_Retail,1096,163.33,146.0,68.72,594,42.07,2.32,3.16,28.74,17.01
+Chennai_South,Electronics,1096,95.4,80.0,49.73,591,52.13,2.32,3.05,30.02,43.92
+Chennai_South,FMCG_Express,1096,276.02,268.0,58.0,728,21.01,2.31,3.11,27.65,5.45
+Chennai_South,Pharma_ColdChain,1096,112.74,112.0,21.19,177,18.79,2.32,3.1,28.92,8.4
+Delhi_NCR,Apparel_Retail,1096,245.91,216.0,106.13,857,43.16,2.5,3.15,50.55,25.6
+Delhi_NCR,Electronics,1096,142.86,120.0,81.32,817,56.92,2.5,3.09,48.54,65.76
+Delhi_NCR,FMCG_Express,1096,400.4,388.0,79.01,795,19.73,2.49,3.11,47.99,7.9
+Delhi_NCR,Pharma_ColdChain,1096,162.96,162.0,31.04,269,19.05,2.49,3.11,48.72,12.15
+Mumbai_West,Apparel_Retail,1096,220.96,193.0,103.69,906,46.93,2.29,3.6,26.82,23.01
+Mumbai_West,Electronics,1096,128.79,109.0,69.45,599,53.93,2.29,3.57,26.37,59.28
+Mumbai_West,FMCG_Express,1096,369.95,361.0,76.59,744,20.7,2.28,3.55,25.46,7.3
+Mumbai_West,Pharma_ColdChain,1096,154.49,154.0,30.52,257,19.75,2.3,3.59,27.1,11.51

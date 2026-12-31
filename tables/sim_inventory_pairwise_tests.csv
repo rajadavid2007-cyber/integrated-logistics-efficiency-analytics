@@ -1,0 +1,13 @@
+env,policy_vs_P1,cost_diff_lakh,cost_diff_pct,fill_diff_pp,paired_t,p_ttest,cohens_d,lower_pct
+E0_Normal_H2,P2_HistGBR_sS,-78.75,-25.94,2.264,-264.5,<1e-300,-8.36,100.0
+E0_Normal_H2,P3_Newsvendor_Qopt,-77.18,-25.43,2.154,-257.4,<1e-300,-8.14,100.0
+E0_Normal_H2,P4_DualML_Adaptive,-78.36,-25.81,2.747,-267.4,<1e-300,-8.46,100.0
+E1_Diwali_Surge30,P2_HistGBR_sS,-135.49,-34.02,3.669,-325.9,<1e-300,-10.31,100.0
+E1_Diwali_Surge30,P3_Newsvendor_Qopt,-130.32,-32.72,3.466,-301.3,<1e-300,-9.53,100.0
+E1_Diwali_Surge30,P4_DualML_Adaptive,-161.74,-40.61,4.889,-392.1,<1e-300,-12.4,100.0
+E2_Monsoon_Spike,P2_HistGBR_sS,-93.2,-25.3,2.853,-195.7,<1e-300,-6.19,100.0
+E2_Monsoon_Spike,P3_Newsvendor_Qopt,-89.06,-24.18,2.637,-180.1,<1e-300,-5.7,100.0
+E2_Monsoon_Spike,P4_DualML_Adaptive,-126.69,-34.4,4.491,-279.0,<1e-300,-8.82,100.0
+E3_Perfect_Storm,P2_HistGBR_sS,-155.93,-30.19,4.481,-263.1,<1e-300,-8.32,100.0
+E3_Perfect_Storm,P3_Newsvendor_Qopt,-148.87,-28.82,4.169,-248.6,<1e-300,-7.86,100.0
+E3_Perfect_Storm,P4_DualML_Adaptive,-221.52,-42.88,6.991,-418.4,<1e-300,-13.23,100.0

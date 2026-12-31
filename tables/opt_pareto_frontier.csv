@@ -1,0 +1,9 @@
+point,co2_cap_t,co2_actual_t,total_cost_lakh,road_pct,rail_pct,open_dcs,exp_dcs
+1,10.0,10.0,808.96,94.8,5.2,"Delhi_NCR, Mumbai_West, Chennai_South, Hyderabad",None
+2,12.97,12.97,795.57,91.3,8.7,"Delhi_NCR, Mumbai_West, Chennai_South, Hyderabad",None
+3,15.93,13.48,794.29,91.3,8.7,"Delhi_NCR, Mumbai_West, Chennai_South, Hyderabad",None
+4,18.9,13.48,794.29,91.3,8.7,"Delhi_NCR, Mumbai_West, Chennai_South, Hyderabad",None
+5,21.86,21.86,789.0,68.7,31.3,"Delhi_NCR, Mumbai_West, Hyderabad",None
+6,24.83,24.83,784.39,68.7,31.3,"Delhi_NCR, Mumbai_West, Hyderabad",None
+7,27.79,25.89,784.36,68.7,31.3,"Delhi_NCR, Mumbai_West, Hyderabad",None
+8,30.76,30.76,780.9,65.8,30.4,"Delhi_NCR, Chennai_South, Hyderabad",None

@@ -1,0 +1,15 @@
+check,before,after,action
+Raw rows ingested,17564,17564,SHA-256: 04b6bb962c3384ae
+Exact duplicate rows removed,28,0,drop_duplicates()
+"Calendar continuity (1,096 d × 16 lanes)",0,0,Verified 0 missing dates
+Negative demand_units repaired,14,0,Set NaN -> lane/promo/Diwali median
+Corrupted avg_temp_c (<0°C or >52°C),6,0,Set NaN -> hub/month train median
+Missing demand_units imputed,68,0,Total repaired incl. neg: 82 (QA MAE=34.0u)
+Missing avg_temp_c imputed,142,0,Total repaired incl. glitches: 148
+Missing rainfall_mm imputed,195,0,Hub/month train median
+Missing fuel_price_inr imputed,118,0,Chronological daily ffill/bfill
+Missing lead_time_days imputed,84,0,Hub × heavy-rain train median
+festival_event NaN -> 'None',14570,0,Explicit non-festival baseline
+Upper IQR outliers retained,962,962,954/962 (99.2%) are festival/promo peaks
+Lower IQR outliers retained,8,8,Genuine monsoon/off-peak troughs
+Final clean dataset rows,17564,17536,SHA-256: e3aa373ca32c524d; 0 nulls

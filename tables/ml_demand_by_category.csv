@@ -1,0 +1,5 @@
+category,q_star,cu_inr,co_inr,hgb_MAE,hgb_MAPE_pct,hgb_R2,nv_naive_lakh,nv_hgb_lakh,nv_qopt_lakh
+Apparel_Retail,0.8434,280.0,52.0,34.78,13.07,0.8332,110.48,49.03,31.9
+Electronics,0.8716,950.0,140.0,22.1,14.01,0.8786,268.49,101.34,70.21
+FMCG_Express,0.8407,95.0,18.0,33.43,8.3,0.7847,28.35,16.81,10.4
+Pharma_ColdChain,0.9155,520.0,48.0,12.52,7.29,0.7598,30.32,24.71,13.15

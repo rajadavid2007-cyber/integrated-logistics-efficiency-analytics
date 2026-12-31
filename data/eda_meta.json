@@ -1,0 +1,18 @@
+{
+  "total_units_3yr": 3561986,
+  "total_revenue_cr_3yr": 377.64,
+  "mean_daily_demand_lane": 203.12,
+  "median_daily_demand_lane": 165.0,
+  "std_daily_demand_lane": 114.55,
+  "mean_lt_days": 2.284,
+  "std_lt_days": 0.511,
+  "delay_rate_2p5_pct": 28.81,
+  "rain_lt_r": 0.645,
+  "port_lt_r": 0.5589,
+  "fuel_mean": 91.92,
+  "fuel_std": 1.54,
+  "fuel_min": 88.78,
+  "fuel_max": 95.35,
+  "mumbai_jul_sep_rain_pct": 58.7,
+  "chennai_oct_dec_rain_pct": 40.7
+}

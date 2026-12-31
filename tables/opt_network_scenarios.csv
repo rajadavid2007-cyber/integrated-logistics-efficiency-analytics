@@ -1,0 +1,10 @@
+scenario,success,total_cost_lakh,mfg_lakh,primary_fr_lakh,lm_fr_lakh,dc_handle_lakh,dc_fixed_lakh,shortfall_lakh,co2_tonnes,fill_rate_pct,open_dcs,exp_dcs,road_pct,rail_pct,air_pct
+S0_Legacy_RoadOnly,True,925.92,666.07,3.64,0.99,14.12,77.0,164.1,8.22,92.52,"Delhi_NCR, Mumbai_West, Bengaluru, Chennai_South",None,100.0,0.0,0.0
+S0b_Legacy_RoadNoSLA,True,794.28,689.3,10.87,1.06,16.05,77.0,0.0,20.31,100.0,"Delhi_NCR, Mumbai_West, Bengaluru, Chennai_South",None,100.0,0.0,0.0
+S1_CostOpt_MILP,True,780.9,697.67,7.29,12.07,14.36,49.5,0.0,30.76,100.0,"Delhi_NCR, Chennai_South, Hyderabad",None,65.8,30.4,3.8
+S2_GreenKnee_MILP,True,794.29,698.44,3.54,4.71,15.59,72.0,0.0,13.48,100.0,"Delhi_NCR, Mumbai_West, Chennai_South, Hyderabad",None,91.3,8.7,0.0
+S1_HistGBR_Input,True,763.18,680.95,7.33,11.32,14.08,49.5,0.0,29.51,100.0,"Delhi_NCR, Chennai_South, Hyderabad",None,65.0,31.0,3.9
+S1_Naive_Input,True,766.88,684.21,7.28,11.69,14.2,49.5,0.0,30.08,100.0,"Delhi_NCR, Chennai_South, Hyderabad",None,65.4,30.7,3.8
+S1_Qopt_Input,True,830.57,741.17,5.58,11.89,16.43,55.5,0.0,27.89,100.0,"Delhi_NCR, Mumbai_West, Hyderabad",None,71.1,28.9,0.0
+S3a_OctPeak_FrozenS1,True,1169.69,1067.51,9.38,13.96,17.96,60.9,0.0,36.69,100.0,"Delhi_NCR, Chennai_South, Hyderabad","Chennai_South, Hyderabad",61.0,35.8,3.2
+S3b_OctPeak_ReOpt,True,1168.1,1060.53,12.07,18.31,17.18,60.0,0.0,48.35,100.0,"Delhi_NCR, Chennai_South, Nagpur_Central, Hyderabad",None,54.7,42.0,3.2

@@ -1,0 +1,9 @@
+driver,group_a,group_b,effect,p_value
+Heavy Rain (>15 mm) -> Lead Time,Wet mean 3.13d (n=1691),Dry mean 2.19d (n=15845),+0.94d (+42.7%),<1e-300
+Heavy Rain -> Non-Pharma Demand,Wet med 184.0u (n=1265),Dry med 196.0u (n=11887),-6.1% median shift,5.85e-03
+Heavy Rain -> Pharma_ColdChain Demand,Wet med 155.0u (n=426),Dry med 137.0u (n=3958),+13.1% median shift,1.87e-23
+Diwali Window -> Apparel_Retail,Diwali mean 465.3u (n=204),Other mean 195.1u (n=4180),+138.5% surge,2.31e-105
+Diwali Window -> Electronics,Diwali mean 325.5u (n=204),Other mean 110.6u (n=4180),+194.3% surge,7.47e-109
+Diwali Window -> FMCG_Express,Diwali mean 482.9u (n=204),Other mean 336.6u (n=4180),+43.5% surge,1.59e-64
+Diwali Window -> Pharma_ColdChain,Diwali mean 161.8u (n=204),Other mean 139.8u (n=4180),+15.7% surge,7.75e-18
+High Port Congestion (>=1.12) -> Delay >2.5d,High 59.6% delayed,Normal 18.4% delayed,3.24× delay risk,<1e-300

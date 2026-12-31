@@ -1,0 +1,6 @@
+scenario,bays,mean_wait_min,p95_wait_min,pharma_wait_min,pharma_breach_pct,util_pct,fixed_tech_inr,detention_inr,pharma_pen_inr,total_cost_day
+D0_Base_3Docks,3,15.51,54.7,15.93,20.61,54.1,24000.0,1917.0,4240.0,30157.0
+D1_AddBay_4Docks,4,3.87,20.13,4.1,4.36,40.6,32000.0,55.0,895.0,32950.0
+D2_Slot_PharmaPri,3,2.64,15.9,1.77,0.73,44.9,28500.0,27.0,140.0,28667.0
+D3_Diwali40_Unprep,3,82.34,179.6,83.69,64.65,77.0,24000.0,55527.0,18515.0,98042.0
+D4_Diwali40_FlexSlot,4,1.52,9.67,1.03,0.04,45.6,41000.0,7.0,15.0,41022.0
